@@ -92,3 +92,7 @@ steps:
         echo "*******************************************************************************"
       fi
 # [END tf-apply]
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+  serviceAccount: 'projects/$PROJECT_ID/serviceAccounts/910070927332@cloudbuild.gserviceaccount.com'
